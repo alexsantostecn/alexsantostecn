@@ -1,11 +1,11 @@
-## 👨🏻‍💻 Prazer, meu nome é Álex, sou desenvolvedor :)
+## 👨🏻‍💻 Olá, meu nome é Álex, sou desenvolvedor :)
 
 ## 💻 Tecnologias e Linguagens:
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,ruby,rails" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,ruby,,rails,react,vite" />
 
 ## 🛠️ Ferramentas e Ambientes:
 
-<img src="https://skillicons.dev/icons?i=vscode,postgres,ubuntu,docker,git" />
+<img src="https://skillicons.dev/icons?i=vscode,git,ubuntu,postgres,docker" />
 
-### ⭐ Obrigado por visitar meu perfil ;)
+### ⭐ Valeu por visitar meu perfil ;)
