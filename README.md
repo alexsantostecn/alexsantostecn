@@ -2,7 +2,7 @@
 
 ## 💻 Tecnologias e Linguagens:
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,ruby,,rails,react,vite" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,ruby,rails,react,vite" />
 
 ## 🛠️ Ferramentas e Ambientes:
 
