@@ -1,5 +1,3 @@
-
-
                            .-=ooooooooo=-.
                         .=oo#############oo=-.
                       .-o########ooo########oo-
@@ -27,4 +25,3 @@
            .--...............---=======oooooooo=oooooooooooooooooooooo=-    .-oooooooo=.
                             .-=ooo##ooooooo######oooooooo====================oooooooooooo====-.
                                   ..-----...                  -oooooooooooooooooooooooo===--..
-                                                                    ..--==---..
