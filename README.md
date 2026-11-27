@@ -1,34 +1,30 @@
 
 
-                             -=o=ooooo=-
-                         .-oo###########oo=-
-                        =o##################o=.
-                      .=#########oo###########=
-                      -o########=-....------=#=
-                      .o######o-.--====-..-===.
-                       .----oo-....-=-....---.
-                         ..-.=.... -o=....==.
-                          .-................
-                          .=-...............               .-------------------================-.
-                           ...-............              .=o####################################o-
-                        .==....----.......               -o####################################o=.
-                       -=oo=-....--==.                  .=o####################################o-
-                 ..===ooooooo=-....=o=-                 -oo####################################=.
-             .==oooooooooooooooo=--=##oo===.           .=o#####################################=
-           ==ooooooooooooooooooooooooooooooo==.        .oo#####################################-
-         .=ooooooooooooooooooooooo==oooooooooo=-       -oo####################################o.
-         =ooooooooooooooooooooooooooooooooooooo=-     .=o#####################################=.
-         =oooooooooooooooooooooooooooooooooooooo=.    -=o####################################o-
-         =ooooooooooooooooooooooooo==ooooooooooo==   .-oo####################################o.
-         -ooooooooooooooooooooooooooooooooooo#oooo=  .=o####################ooooooo##########=.
-         -ooooooooooo#ooooooooooooooooooooooooooooo-.-oo##################@##oooooo##########-
-         =oooooooooooooooooooooooooooooooooooooooooo=oo##################@@##ooooooo#########-
-         .=ooooooooooooooooooooooooooooooooo##ooo===ooo##################@@###oooooo########o.
-         -oooo========ooooooooooooooooooooooooo=-...-=o##############oo#######oooooooo====--.
-         .==o===--.....---==ooooooo====--.....--.....--====-....            -oooooooo-
-          ==o=-..................--..............-...==---...               .oooooooo=.
-           ==-.........................-====---.--====oo=====oo#oo==--.      =oooooooo-
-            .................-=ooo####################################o-    .-##ooooooo--.
-                             .-=oo#############oooo====---....-=======oooooooo##ooooooooooooo=.
-                                    .....                     -=oo#####ooooo######ooo==---..
-                                                                     ..----...
+                           .-=ooooooooo=-.
+                        .=oo#############oo=-.
+                      .-o########ooo########oo-
+                      -oo######o=---========o#=.
+                      -oo#####o=---====-..--==-
+                       ----==o=-...-=--...---.
+                        ..-----....-=-....==.
+                         .-=-................
+                          .---......-.......             .-==ooooooooooooooooooooooooooooooooooo=-
+                         .--..----........               -ooo##################################o=-
+                       .-o=--...--==-....               .=ooo##oo##############################o=.
+                 ..--==ooooo==--..-=o=.                .-=oo###ooooo###########################=-
+             .-=oooooooooooooooo=--=oooo==-.           .=oo######o#############################=.
+          .==ooooooooooooooooooooooooooooooo==-        -ooo###################################o-
+         -==ooooooooooooooooooooooo=oooooooooo=-.     .-oo###################################oo-
+        .=oooooooooooooooooooooooooooooooooooooo-     -=oo###################################o=.
+        .=oooooooooooooooooooooooooooooooooooooo=.   .-=o####################################o-.
+        .=ooooooooooooooooooooooooooooooooooooooo=-  .=oo###################ooooooo##########=.
+         -=ooooooooooooooooooooooooooooooooooooooo=-.-ooo###################oooooooo########o=.
+        .=oooooooooooooooooooooooooooooooooooooooooo=ooo####################ooooooooo#######o-
+         -=ooooooooooooooooooooooooooooooooooooo=====ooo#####################oooooooo######oo.
+         -=oo=========ooooooooooooooooooo====o==-...-=oooooooooooooooooooooooooooooooo==---..
+         .======--.....----===========---....----....-------...            .-ooooooo==.
+          -==--.........................------..-----===----------..        .=oooooooo-
+           .--...............---=======oooooooo=oooooooooooooooooooooo=-    .-oooooooo=.
+                            .-=ooo##ooooooo######oooooooo====================oooooooooooo====-.
+                                  ..-----...                  -oooooooooooooooooooooooo===--..
+                                                                    ..--==---..
